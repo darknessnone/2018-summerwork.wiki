@@ -14,8 +14,8 @@
 
 答：为了防止误解，我们在下图中标记了图片的管道长度，1600为不包含交点的长度。
 
-[新图片](images/1.png)
-[!image](https://github.com/darknessnone/2018-summerwork/blob/master/image/1.png)
+[1.png](images/1.png)
+
 
 助教邮箱：674725808@qq.com，jwq18@mails.tinghua.edu.cn
 
