@@ -16,6 +16,19 @@
 
 [Question4.png](images/1.png)
 
+5.大作业题目中芯片管道的宽度改变后，在图像中是什么样子？
+
+答： 管道宽度改变时，修改非节点区域的管道宽度。相邻管道（同一行或同一列）边界的最小值应大于200。互相垂直的管道同时变宽会相交，不考虑两者之间的影响。如下举例。
+
+原始的结构： [Question5-1.png](https://github.com/darknessnone/2018-summerwork/blob/master/image/5-1.png)
+
+一个管道变宽后的结果： [Question5-2.png](https://github.com/darknessnone/2018-summerwork/blob/master/image/5-2.png)
+
+同一列管道之间间距的约束： [Question5-3.png](https://github.com/darknessnone/2018-summerwork/blob/master/image/5-3.png)
+
+互相垂直管道同时变宽的结果： [Question5-4.png](https://github.com/darknessnone/2018-summerwork/blob/master/image/5-4.png)
+
+
 
 助教邮箱：674725808@qq.com，jwq18@mails.tinghua.edu.cn
 
