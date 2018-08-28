@@ -13,7 +13,8 @@
 4.大作业题目中芯片的管道长度为1600，是否包含交点？
 
 答：为了防止误解，我们在下图中标记了图片的管道长度，1600为不包含交点的长度。
-[!image]{}
+
+[!image]{https://github.com/darknessnone/2018-summerwork/blob/master/image/1.png}
 
 助教邮箱：674725808@qq.com，jwq18@mails.tinghua.edu.cn
 
